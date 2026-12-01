@@ -1,0 +1,28 @@
+{
+  "frames": 8,
+  "test_total": 149,
+  "classification": {
+    "evaluated": 149,
+    "accuracy": 0.6711409395973155,
+    "balanced_accuracy": 0.5,
+    "precision_fake": 0.6711409395973155,
+    "recall_fake": 1.0,
+    "f1_fake": 0.8032128514056225,
+    "roc_auc": 0.5906122448979592
+  },
+  "lm": {
+    "evaluated": 149,
+    "unknown": 0,
+    "accuracy": 0.6845637583892618,
+    "balanced_accuracy": 0.5204081632653061,
+    "precision_fake": 0.6802721088435374,
+    "recall_fake": 1.0,
+    "f1_fake": 0.8097165991902834
+  },
+  "head_agreement": 0.9865771812080537,
+  "outcomes": {
+    "both_wrong": 47,
+    "lm_only_correct": 2,
+    "both_correct": 100
+  }
+}
