@@ -1,0 +1,16 @@
+{
+  "n": 3304,
+  "accuracy": 0.576271186440678,
+  "balanced_accuracy": 0.5,
+  "precision_fake": 0.576271186440678,
+  "recall_fake": 1.0,
+  "f1_fake": 0.7311827956989247,
+  "real_specificity": 0.0,
+  "confusion_matrix": {
+    "tn": 0,
+    "fp": 1400,
+    "fn": 0,
+    "tp": 1904
+  },
+  "roc_auc": 0.6994959858943577
+}
